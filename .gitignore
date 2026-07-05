@@ -1,0 +1,25 @@
+# Trained model weights (large binary)
+*.pt
+*.pth
+model.pt
+
+# Android client bundle (separate project deliverable)
+*.apk
+*.aab
+EyePlant.zip
+
+# Datasets
+data/
+dataset/
+PlantVillage/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.env.*

@@ -23,3 +23,14 @@ venv/
 # Secrets
 .env
 .env.*
+
+# Android build artifacts / IDE / local config
+android/build/
+android/app/build/
+android/.gradle/
+android/.idea/
+android/local.properties
+*.keystore
+*.jks
+android/captures/
+android/.cxx/

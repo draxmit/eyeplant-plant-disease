@@ -65,8 +65,10 @@ eyeplant-plant-disease/
 │   └── requirements.txt
 ├── model/
 │   └── train_resnet9.ipynb    # ResNet-9 architecture + training (One-Cycle LR)
+├── android/                   # Kotlin Android client (built by Nathanael Moses) + a "PlantyAI" Gemini chat
+│   └── app/src/main/…
 ├── README.md
-└── .gitignore                 # excludes model weights + the Android client bundle
+└── .gitignore
 ```
 
 ## How to run the API
@@ -79,6 +81,13 @@ cd api
 pip install -r requirements.txt
 flask run                      # serves POST /buatmodel
 ```
+
+## Android app
+
+The Kotlin client lives in [`android/`](./android) (built by **Nathanael Moses**). It calls the Flask API
+for leaf diagnosis and adds a Gemini-powered **"PlantyAI"** chat. To build it, copy
+`android/local.properties.example` → `android/local.properties` and set your own `GEMINI_API_KEY` —
+no keys are committed.
 
 ## Screenshots
 

@@ -1,0 +1,16 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.EyePlant" parent="Theme.Material3.DynamicColors.Light">
+        <item name="android:windowBackground">@color/bgColor</item>
+
+    </style>
+
+    <style name="Theme.EyePlant" parent="Base.Theme.EyePlant" />
+  <!-- Base application theme. -->
+    <style name="Base.Theme.Design.Light.NoActionBar" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+    <style name="Theme.Design.Light.NoActionBar" parent="Base.Theme.Design.Light.NoActionBar" />
+</resources>

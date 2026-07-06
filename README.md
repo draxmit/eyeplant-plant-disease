@@ -4,7 +4,7 @@
 > catch crop pests and diseases (*organisme pengganggu tanaman*) early, when they're still treatable.
 > A 3-person project — **my part was the machine-learning model and the inference API**.
 
-**Context:** Applied ML project (BINUS AI coursework, extended into a student proposal)
+**Context:** Applied computer-vision project, extended into a student proposal
 **My role:** 🧠 **ResNet-9 model + Flask REST inference API** (end to end)
 **Result:** **98.8%** validation accuracy across **38 disease classes**
 
